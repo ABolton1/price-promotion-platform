@@ -1,3 +1,7 @@
 spring:
   application:
     name: price-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/prices
+    username: price
+    password: price
